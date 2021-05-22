@@ -12,3 +12,5 @@ The hidden folder refers to a folder that PluginManager will use to hide add-ons
  The zip files folder path is optional but recommended. If supplied, it will provide a default location to start looking for zip files during the operation of the program.
 
 Logging is not yet implemented for end users. At this point only debug logging is supported. In the near future, a text file log will be added to support troubleshooting by the end-user.
+
+Note: Changes made on this page are committed when the window closes, either by clicking "Done," or by clicking on the close button in the upper right corner of the window. In other words, the cancellation of changes made within the window is not supported.
