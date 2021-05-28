@@ -18,12 +18,12 @@ If folders have been associated with a package, those folders will be shown in
 the data grid at the bottom of the window under "Packages."
 
 In the upper right of both tab pages is a "Setup" link to open the
-[Setup Window.](The-Setup-Window.md)
+[Setup Window.](The-Setup-Window)
 
 For more information see
 
-- [The Folders Tab](Main-Window-Folders-Tab.md)
-- [The Packages Tab](Main-Window-Packages-Tab.md)
+- [The Folders Tab](Main-Window-Folders-Tab)
+- [The Packages Tab](Main-Window-Packages-Tab)
 
 
 
