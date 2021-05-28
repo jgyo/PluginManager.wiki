@@ -1,7 +1,7 @@
 # The Setup Window
 The setup window can be opened by clicking on "Setup" in the upper right of the main window.
 
-![Setup Window](https://i.imgur.com/0obiImq.png)
+![2021 05 27 16 20 12](images/2021-05-27_16-20-12.jpg)
 
 The community and hidden files folder path fields must be supplied before the program can be used. The community folder field should point to the directory where third-party add-ons are installed for MSFS. The exact location of the community folder will differ from one computer to the next depending on how MSFS was installed. A good web page to help find the folder can be found at Just Flight here:
 
