@@ -1,5 +1,5 @@
 [Home](https://github.com/jgyo/PluginManager/wiki)  
-[The Main Window](The-Main-Wndow)
+[The Main Window](The-Main-Window)
 
 - [The Folders Tab](Main-Window-Folders-Tab)
   - [Delete Selected Folders](Delete-Selected-Folders)
