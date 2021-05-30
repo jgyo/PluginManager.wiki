@@ -4,7 +4,7 @@
 - [The Folders Tab](Main-Window-Folders-Tab)
   - [Delete Selected Folders](Delete-Selected-Folders)
   - [Hide Selected Folders](Hide-Selected-Folders)
-  - [Resotre Selected Folders](Restore-Selected-Folders)
+  - [Restore Selected Folders](Restore-Selected-Folders)
   - [Edit Selected Folder](Edit-Selected-Folder)
 - [The Packages Tab](Main-Window-Packages-Tab)
 
