@@ -1,8 +1,8 @@
 # Delete Selected Folders
 
 The "Delete Selected Folders" option is available through
-the "Delete" button at the bottom of the ["Folders"](Main-Window-Folders-Tab.md) tab
-of the [main window.](The-Main-Window.md)
+the "Delete" button at the bottom of the ["Folders"](Main-Window-Folders-Tab) tab
+of the [main window.](The-Main-Window)
 
 ![Selected Folder Items](images/2021-05-30_3-40-11.jpg)
 
