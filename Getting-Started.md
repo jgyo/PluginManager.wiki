@@ -21,7 +21,7 @@ for the next step.
 2. Execute either setup.exe or setup.msi to start the installation. We recommend that you use setup.exe, but either will usually work just fine.
 3. You may receive a warning from your operating system. If you have followed our instructions, your download should be safe. Please ignore the warnings and push through to complete the installation.
 4. Follow the instructions in the setup wizard to complete the installation.
-5. You should find a shortcut to Plugin Manager on your desktop and start menu after the installation.
+5. You should find a shortcut to Plugin Manager on your desktop and start menu after the installation.<br>
 ![Plugin Manager Shortcut](images/2021-05-30_4-53-05.jpg)
 
 ## Setup Plugin Manager
