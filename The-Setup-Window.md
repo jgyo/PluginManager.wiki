@@ -1,7 +1,7 @@
 # The Setup Window
 Open the setup window by clicking on "Setup" in the upper right of the [main window.](The-Main-Window)
 
-![2021 05 27 16 20 12](images/2021-05-27_16-20-12.jpg)
+![The Setup Window](images/2021-05-27_16-20-12.jpg)
 
 You must supply paths to the community folder and a special hidden folder before using Plugin Manager. The community folder field should point to the directory where third-party add-ons are installed for MSFS. The exact location of the community folder will differ from one computer to the next depending on how MSFS was installed. A good web page to help find the folder can be found at Just Flight here:
 
