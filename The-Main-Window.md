@@ -25,5 +25,3 @@ For more information see
 - [The Folders Tab](Main-Window-Folders-Tab)
 - [The Packages Tab](Main-Window-Packages-Tab)
 
-
-
