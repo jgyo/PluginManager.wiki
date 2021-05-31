@@ -2,16 +2,14 @@
 
 The "Delete Selected Folders" option is available through
 the "Delete" button at the bottom of the ["Folders"](Main-Window-Folders-Tab) tab
-of the [main window.](The-Main-Window)
+of the [main window.](The-Main-Window) The option will delete the selected folder from the community or hidden folders and remove the database record of the folder.
 
 ![Selected Folder Items](images/2021-05-30_3-40-11.jpg)
 
 The "Delete" button will be disabled if nothing is selected
 in the table, and enabled if one or more items are selected.
 
-After clicking "Delete" you will be asked if you want to
-delete only the folders on the hard drive, only the database
-records of those folders, or both.
+After clicking "Delete" you will have an opportunity to cancel the operation.
 
-After making your selection you will be told what is about to
-happen and given a chance to cancel the operation.
+![Delete Selected Folders Warning](images\2021-05-31_10-39-58.jpg)
+
