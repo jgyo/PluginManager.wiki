@@ -9,7 +9,7 @@ of the [main window.][2]
 The "Delete" button will be disabled if nothing is selected
 in the table, and enabled if one or more items are selected.
 
-After clicking "Delete" you will be asked if you want to delete zip files only, the selected records only, or both records and files. You can cancel the operation at this time too.
+After clicking "Delete," you will be asked if you want to delete zip files only, the selected records only, or both records and files. You can cancel the operation at this time too.
 
 ![Delete Requested Query](images/2021-05-31_10-58-58.jpg)
 

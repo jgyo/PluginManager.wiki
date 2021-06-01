@@ -1,6 +1,6 @@
 # The Folders Tab
 
-Under the "Folders" tab on the (["Main Window"](The-Main-Wndow)) 
+Under the "Folders" tab on the (["Main Window"](The-Main-Window)) 
 a data grid shows information about known folders that
 have been installed on your computer for various packages. Folders can be linked to known packages using the "Package id" field of a package.
 
