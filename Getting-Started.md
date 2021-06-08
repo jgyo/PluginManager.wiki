@@ -21,7 +21,7 @@ for the next step.
 2. Execute either setup.exe or setup.msi to start the installation. We recommend that you use setup.exe, but either will usually work just fine.
 3. You may receive a warning from your operating system. If you have followed our instructions, your download should be safe. Please ignore the warnings and push through to complete the installation.
 4. Follow the instructions in the setup wizard to complete the installation.
-5. You should find a shortcut to Plugin Manager on your desktop and start menu after the installation.<br>
+5. You should find a shortcut to Plugin Manager on your desktop and Start Menu after the installation.<br>
 ![Plugin Manager Shortcut](images/2021-05-30_4-53-05.jpg)
 
 ## Setup Plugin Manager
@@ -29,10 +29,10 @@ for the next step.
 The first time you run Plugin Manager, it will have an invalid setup. You need to complete the setup process before you can do anything useful with the program. Follow these steps to complete the setup.
 
 1. Start Plugin Manager from one of the shortcuts.
-2. In the upper right corner of the <a href="The-Main-Window" target="_blank">main window</a> click on the "Setup" link.<br> 
-![The Setup Link](images/2021-05-30_5-00-11.jpg)
+2. Click on the "Setup" menu item within the "File" menu.<br> 
+![Setup Menu Item](https://i.imgur.com/9jn9xXZ.png)
 3. The <a href="The-Setup-Window" target="_blank">"Setup Window"</a> will open.
-4. At a minimum, specify directory paths to your community folder and a special hidden folder where plugin folders can be moved to hide them from MSFS. The <a href="The-Setup-Window" target="_blank">"Setup Window"</a> page will give you more information about this window.
+4. At a minimum, specify directory paths to your community folder and a special hidden folder where you can move plugin folders to hide them from MSFS. The <a href="The-Setup-Window" target="_blank">"Setup Window"</a> page will give you more information about this window.
 
 ## Conclusion
 After completing all of the above steps, you should be ready to use Plugin Manager to manage your MSFS third-party add-ons. 
