@@ -16,7 +16,7 @@
 
 [**The Setup Window**](The-Setup-Window)<br>
 [**Find Zip Files Window**](Find-Zip-Files-Window)<br>
-
+[**Folder Editor Window**](Folder-Editor-Window)<br>
 
 
 
