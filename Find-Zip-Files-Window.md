@@ -11,7 +11,7 @@ After adding the selected zip files to the database, Plugin Manager will summari
 
 ![Zip Files Added][4]
 
-  [1]: images\2021-05-31_9-06-43.jpg
+  [1]: images/2021-05-31_9-06-43.jpg
   [2]: images/2021-05-31_10-54-23.jpg
   [3]: The-Main-Window
   [4]: images/2021-05-31_10-54-23.jpg
