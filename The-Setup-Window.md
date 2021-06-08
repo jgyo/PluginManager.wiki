@@ -1,7 +1,7 @@
 # The Setup Window
 Open the setup window by clicking on "Setup" in the upper right of the [main window.](The-Main-Window)
 
-![The Setup Window](images/2021-05-27_16-20-12.jpg)
+![The Setup Window](https://i.imgur.com/JxAdHbx.png)
 
 You must supply paths to the community folder and a special hidden folder before using Plugin Manager. The community folder field should point to the directory where third-party add-ons are installed for MSFS. The exact location of the community folder will differ from one computer to the next depending on how MSFS was installed. A good web page to help find the folder can be found at Just Flight here:
 
@@ -11,6 +11,6 @@ The hidden folder refers to a folder that Plugin Manager will use to hide add-on
 
 The zip files folder path is optional but recommended. If supplied, it will provide a default location to start looking for zip files during the program's operation.
 
-Logging is not yet implemented for end users. At this point, only debug logging is supported. Soon, we will add a text file log to help troubleshooting by the end-user.
+Logging is available to the end-user for troubleshooting. Checking the "Enable logging" check box will turn logging on and enable logging at the next program start. The end-user can turn logging off or on within the "Logging" menu of the main menu.
 
 **Note:** Changes made on this page are committed when the window closes, either by clicking "Done" or by clicking on the close button in the upper right corner of the window. In other words, the cancellation of changes made within the window is not supported.
