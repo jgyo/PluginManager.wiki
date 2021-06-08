@@ -1,7 +1,7 @@
 # Folder Editor Window
 Plugin Manager opens the "Folder Editor" window when you click on the "Edit" button at the bottom of the ["Folders"][1] tab of the [main window.][2]
 
-![The folder editor](images/2021-06-01_6-26-17.jpg)
+![The folder editor](https://i.imgur.com/6fmF74a.png)
 
 The only editable field in this window is the "Zip File Name." The "Folder Name" and "Install Date" are properties of the plugin folder with the community or hidden folders, and "Plugin Name" and "Version" are fields that come from the zip file record of the selected zip file. The "Hidden" field reflects in which folder the plugin folder is found. If it is not hidden, it is in the community folder. Otherwise, it is in the hidden folder.
 
