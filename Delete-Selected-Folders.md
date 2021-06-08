@@ -11,5 +11,5 @@ in the table, and enabled if one or more items are selected.
 
 After clicking "Delete," you will have an opportunity to cancel the operation.
 
-![Delete Selected Folders Warning](images\2021-05-31_10-39-58.jpg)
+![Delete Selected Folders Warning](images/2021-05-31_10-39-58.jpg)
 
