@@ -4,7 +4,7 @@ The "Delete Selected Zip Files" option is available through
 the "Delete" button at the bottom of the [Packages][1] tab
 of the [main window.][2]
 
-![Zip File Records](https://i.imgur.com/l516DeH.png)
+![Zip File Records](https://i.imgur.com/w3C329i.pngg)
 
 The "Delete" button will be disabled if nothing is selected
 in the table, and enabled if one or more items are selected.
