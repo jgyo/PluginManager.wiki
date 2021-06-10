@@ -8,6 +8,6 @@ Fixes and updates in the next release.
 1. Window positioning logic added for all windows. #18
 1. About window icon updated. #17
 1. Logging level selection enabled at all times. #20
-1. Added checks for an updated version. <img src="images/newFeature.png" style="position:absolute;" >
+1. Added checks for an updated version. ![New Feature](images/newFeature.png)
 
 June 8, 2021 Version 1.0.30 Initial Production Release
