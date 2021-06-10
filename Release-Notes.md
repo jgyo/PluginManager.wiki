@@ -10,4 +10,4 @@ Fixes and updates in the next release.
 1. Logging level selection enabled at all times. #20
 1. Added checks for an updated version. ![New Feature](images/newFeature.png)
 
-June 8, 2021 Version 1.0.30 Initial Production Release
+Initial Production Release, June 8, 2021, Version 1.0.30
