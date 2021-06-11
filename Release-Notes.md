@@ -2,7 +2,8 @@
 
 Updated: June 10, 2021
 
-Fixes and updates in the next release.
+Pre-production Release, June 20, 2021, Version 1.1.0-Beta
+Fixes and updates in this release.
 
 1. Fixed crash due to redundant zip file record deletion. #21
 1. Window positioning logic added for all windows. #18
