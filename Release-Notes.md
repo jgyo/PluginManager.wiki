@@ -2,7 +2,7 @@
 
 Updated: June 10, 2021
 
-Pre-production Release, June 20, 2021, Version 1.1.0-Beta
+Pre-production Release, June 20, 2021, Version 1.1.0-Beta<br>
 Fixes and updates in this release.
 
 1. Fixed crash due to redundant zip file record deletion. #21
