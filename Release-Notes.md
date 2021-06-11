@@ -2,7 +2,7 @@
 
 Updated: June 10, 2021
 
-Pre-production Release, June 20, 2021, Version 1.1.0-Beta<br>
+Pre-production Release, June 20, 2021, [Version 1.1.0-Beta](https://github.com/jgyo/PluginManager/releases/tag/v.1.1.0-Beta)<br>
 Fixes and updates in this release.
 
 1. Fixed crash due to redundant zip file record deletion. #21
@@ -11,4 +11,4 @@ Fixes and updates in this release.
 1. Logging level selection enabled at all times. #20
 1. Added checks for an updated version. ![New Feature](images/newFeature.png)
 
-Initial Production Release, June 8, 2021, Version 1.0.30
+Initial Production Release, June 8, 2021, [Version 1.0.30](https://github.com/jgyo/PluginManager/releases/tag/v.1.0.30)
