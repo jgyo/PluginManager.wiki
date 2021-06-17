@@ -7,7 +7,7 @@ Pre-production Release, June 17,2021, [Version 1.1.2-Beta](https://github.com/jg
 1. Added support for 7zip archive opening and extraction. ![New Feature](images/newFeature.png)
 1. Fixed issue where some disposable objects were not disposed of properly.
 
-Pre-production Release, June 20, 2021, [Version 1.1.0-Beta](https://github.com/jgyo/PluginManager/releases/tag/v.1.1.0-Beta)<br>
+Pre-production Release, June 10, 2021, [Version 1.1.0-Beta](https://github.com/jgyo/PluginManager/releases/tag/v.1.1.0-Beta)<br>
 Fixes and updates in this release.
 
 1. Fixed crash due to redundant zip file record deletion. #21
