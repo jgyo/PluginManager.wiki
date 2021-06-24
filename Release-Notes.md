@@ -1,6 +1,8 @@
 # Plugin Manager Release Notes
 
-Updated: June 17, 2021
+Updated: June 24, 2021
+
+1. Fixed issue #23 where path names were not displayed correctly in opened archives.
 
 Pre-production Release, June 17,2021, [Version 1.1.2-Beta](https://github.com/jgyo/PluginManager/releases/tag/1.1.2-Beta)
 
