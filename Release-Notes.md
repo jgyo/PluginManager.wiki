@@ -2,6 +2,8 @@
 
 Updated: June 24, 2021
 
+Production Release, June 24, 2021, [Version 1.1.4](https://github.com/jgyo/PluginManager/releases/tag/v.1.1.4)<br>
+
 1. Fixed issue #26, in which the program would crash when trying to delete zip files.
 1. Fixed issue #27, in which ZIP files would not open.
 
