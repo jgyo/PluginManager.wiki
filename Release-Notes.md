@@ -8,7 +8,6 @@ Production Release, June 24, 2021, [Version 1.1.4](https://github.com/jgyo/Plugi
 1. Fixed issue #27, in which ZIP files would not open.
 
 Production Release, June 24, 2021 [Version 1.1.3](https://github.com/jgyo/PluginManager/releases/tag/v.1.1.3)<br>
-Fixes and updates in this release:
 
 1. Fixed issue #23 where path names were not displayed correctly in opened archives.
 1. New Feature: Added support for 7zip archive opening and extraction.
